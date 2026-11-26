@@ -103,6 +103,6 @@ Previously saved tasks are automatically loaded when the program starts.
 
 ## Author
 
-Suman Kumar Yadav
+Rehan Shaikh
 
 BCA (AI & Data Science)
